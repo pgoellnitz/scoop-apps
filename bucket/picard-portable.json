@@ -5,7 +5,7 @@
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://data.musicbrainz.org/pub/musicbrainz/picard/MusicBrainz-Picard-3.0.6.exe",
+            "url": "https://data.musicbrainz.org/pub/musicbrainz/picard/MusicBrainz-Picard-3.0.6.exe#/picard.exe",
             "hash": "md5:529445274e38d60762534fcbb049425d"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://data.musicbrainz.org/pub/musicbrainz/picard/MusicBrainz-Picard-$version.exe"
+                "url": "https://data.musicbrainz.org/pub/musicbrainz/picard/MusicBrainz-Picard-$version.exe#/picard.exe"
             }
         },
         "hash": {
