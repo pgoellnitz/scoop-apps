@@ -15,7 +15,7 @@
     ],
     "checkver": {
         "url": "https://picard.musicbrainz.org/downloads/",
-        "regex": "(?s)(?<version>[\\d.]+).*?64-bit portable"
+        "regex": "(?<version>\\d+\\.\\d+\\.\\d+)\\s*<em>64-bit portable</em>"
     },
     "autoupdate": {
         "architecture": {
@@ -25,7 +25,7 @@
         },
         "hash": {
             "url": "https://picard.musicbrainz.org/downloads/",
-            "find": "(?s)$version.*?64-bit portable.*?([a-fA-F0-9]{32})"
+            "regex": "$version\\s*<em>64-bit portable</em></td>\\s*<td[^>]*>([a-fA-F0-9]{32})"
         }
     }
 }
