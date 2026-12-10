@@ -1,0 +1,28 @@
+{
+    "version": "0.46.0",
+    "description": "Self-hosted backup automation tool with a web UI, built on Restic",
+    "homepage": "https://github.com/nicotsx/zerobyte",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/nicotsx/zerobyte/releases/download/v0.46.0/zerobyte-v0.46.0-win-x64.exe#/dl.7z",
+    "hash": "c1c8f3b4620c3b7e43ad18658bf7c66432c179a43e2fad9c5ebb47a4d31431dd",
+    "pre_install": [
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
+        "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R*\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "bin": "zerobyte.exe",
+    "shortcuts": [
+        [
+            "zerobyte.exe",
+            "Zerobyte"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/nicotsx/zerobyte/releases/download/v$version/zerobyte-v$version-win-x64.exe#/dl.7z",
+        "hash": {
+            "url": "https://api.github.com/repos/nicotsx/zerobyte/releases/tags/v$version",
+            "jsonpath": "$.assets[?(@.name == 'zerobyte-v$version-win-x64.exe')].digest",
+            "regex": "sha256:([a-f0-9]{64})"
+        }
+    }
+}
